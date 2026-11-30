@@ -1,0 +1,13 @@
+# Endstone Local Chat — налаштування
+
+# Радіус локального чату в блоках
+radius = 50
+# Повідомлення, що починається з цього символу, йде в глобальний чат
+global_symbol = "!"
+
+# Формат повідомлень: {prefix} — префікс рангу, {name} — нік, {message} — текст
+global_format = "§6[Г]§r {prefix}§f{name}§7: §f{message}"
+local_format = "§a[Л]§r {prefix}§f{name}§7: §f{message}"
+spy_format = "§8[Шпигун] {name}: {message}"
+
+nobody_heard = "§7Вас ніхто не почув. Щоб написати всім, почніть повідомлення з §e!"
