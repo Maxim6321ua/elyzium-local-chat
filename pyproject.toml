@@ -7,6 +7,9 @@ name = "endstone-local-chat"
 version = "1.0.0"
 description = "Локальний чат у радіусі 50 блоків і глобальний через !"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Maxim6321ua (Timoxa Craft Studio)" }]
 dependencies = ["endstone>=0.11.0"]
 
 [project.entry-points.endstone]
